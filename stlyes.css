@@ -1,0 +1,103 @@
+.contacto-section {
+  max-width: 600px;
+  margin: 3rem auto;
+  padding: 2rem;
+  background-color: #111827;
+  color: #f9fafb;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+.contacto-section h2 {
+  margin: 0 0 0.4rem;
+  font-size: 1.75rem;
+}
+
+.contacto-subtitulo {
+  margin: 0 0 1.5rem;
+  color: #9ca3af;
+  font-size: 0.95rem;
+}
+
+.contacto-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.1rem;
+}
+
+.campo {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.campo label {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #e5e7eb;
+}
+
+.campo input,
+.campo textarea {
+  padding: 0.75rem 0.9rem;
+  border-radius: 8px;
+  border: 1px solid #374151;
+  background-color: #1f2937;
+  color: #f9fafb;
+  font-size: 0.95rem;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.campo input:focus,
+.campo textarea:focus {
+  outline: none;
+  border-color: #6366f1;
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.25);
+}
+
+.campo input.invalido,
+.campo textarea.invalido {
+  border-color: #ef4444;
+}
+
+.error-msg {
+  min-height: 1rem;
+  font-size: 0.8rem;
+  color: #f87171;
+}
+
+.btn-enviar {
+  margin-top: 0.4rem;
+  padding: 0.85rem 1.2rem;
+  border: none;
+  border-radius: 8px;
+  background-color: #6366f1;
+  color: #ffffff;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s, transform 0.1s;
+}
+
+.btn-enviar:hover {
+  background-color: #4f46e5;
+}
+
+.btn-enviar:active {
+  transform: scale(0.99);
+}
+
+.estado-envio {
+  margin: 0.25rem 0 0;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.estado-envio.exito {
+  color: #34d399;
+}
+
+.estado-envio.error {
+  color: #f87171;
+}
